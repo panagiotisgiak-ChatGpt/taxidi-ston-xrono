@@ -1,4 +1,4 @@
-const VERSION = '2fabd415b841-pwa1';
+const VERSION = '5aa708fa7891-pwa2';
 const CACHE_PREFIX = 'taxidi-ston-xrono:' + self.registration.scope + ':';
 const CACHE = CACHE_PREFIX + VERSION;
 const APP = new URL('./index.html', self.registration.scope).href;
